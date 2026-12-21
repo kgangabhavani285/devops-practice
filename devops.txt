@@ -1,0 +1,6 @@
+Project Name: DevOps Practice
+  Description:
+This is my first GitHub project.
+  Purpose:
+Learning GitHub and DevOps basics.
+  Created by: Student
